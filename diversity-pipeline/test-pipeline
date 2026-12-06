@@ -1,0 +1,33 @@
+
+import pandas as pd
+from pipeline import clean_biodiversity_data, enrich_with_state_data
+
+
+def test_cleaning_removes_nulls():
+    df = pd.DataFrame({
+        "lat": [1, None],
+        "lon": [2, 3],
+        "date": ["2023-01-01", "2023-01-02"]
+    })
+    cleaned, metrics = clean_biodiversity_data(df)
+    assert metrics["clean_count"] == 1
+
+
+def test_enrichment_keeps_rows():
+    df = pd.DataFrame({"state": ["Massachusetts"]})
+    ref = pd.DataFrame({
+        "state": ["Massachusetts"],
+        "land_area_sq_km": [27336]
+    })
+    enriched = enrich_with_state_data(df, ref)
+    assert len(enriched) == 1
+
+
+def test_month_extraction():
+    df = pd.DataFrame({
+        "lat": [1],
+        "lon": [1],
+        "date": ["2023-05-10"]
+    })
+    cleaned, _ = clean_biodiversity_data(df)
+    assert cleaned.iloc[0]["month"] == 5
