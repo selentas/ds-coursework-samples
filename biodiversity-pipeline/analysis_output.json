@@ -1,0 +1,74 @@
+[
+    {
+        "state":"Connecticut",
+        "observations":15,
+        "land_area":12542.0,
+        "obs_per_1000_sq_km":1.1959815022
+    },
+    {
+        "state":"Delaware",
+        "observations":1,
+        "land_area":5047.0,
+        "obs_per_1000_sq_km":0.1981375074
+    },
+    {
+        "state":"Maine",
+        "observations":10,
+        "land_area":79883.0,
+        "obs_per_1000_sq_km":0.1251830803
+    },
+    {
+        "state":"Maryland",
+        "observations":29,
+        "land_area":25142.0,
+        "obs_per_1000_sq_km":1.153448413
+    },
+    {
+        "state":"Massachusetts",
+        "observations":43,
+        "land_area":20202.0,
+        "obs_per_1000_sq_km":2.1285021285
+    },
+    {
+        "state":"New Hampshire",
+        "observations":4,
+        "land_area":23187.0,
+        "obs_per_1000_sq_km":0.1725104584
+    },
+    {
+        "state":"New Jersey",
+        "observations":9,
+        "land_area":19047.0,
+        "obs_per_1000_sq_km":0.4725153567
+    },
+    {
+        "state":"New York",
+        "observations":38,
+        "land_area":122057.0,
+        "obs_per_1000_sq_km":0.3113299524
+    },
+    {
+        "state":"Pennsylvania",
+        "observations":10,
+        "land_area":115883.0,
+        "obs_per_1000_sq_km":0.0862939344
+    },
+    {
+        "state":"Rhode Island",
+        "observations":2,
+        "land_area":2678.0,
+        "obs_per_1000_sq_km":0.7468259895
+    },
+    {
+        "state":"Vermont",
+        "observations":18,
+        "land_area":23871.0,
+        "obs_per_1000_sq_km":0.7540530351
+    },
+    {
+        "state":"Virginia",
+        "observations":20,
+        "land_area":102279.0,
+        "obs_per_1000_sq_km":0.1955435622
+    }
+]
